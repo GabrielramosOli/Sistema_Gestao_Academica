@@ -1,0 +1,11 @@
+Gabriel;gabrielolir007@gmail.com;1536002;CC
+Pedro;pedinNoia04@gmail.com;9353003;Direito
+Vitor;vitindugrau98@gmail.com;8744005;Odontologia
+Paula;paulinhaaugutass@gmail.com;8955001;Ads
+Maria;mariajuliasilv@gmail.com;3139002;CC
+Julio;jujucesarlemos@gmail.com;3435002;CC
+Paulo;paulindogogo@gmail.com;2423003;Direito
+Miguel;miguel.gigante@gmail.com;2783002;CC
+Jose;joseribeiro@gmail.com;CC;2242002
+Ana;anacastro78@gmail.com;6055005;Odontologia
+Pauliana;null;null;null;
